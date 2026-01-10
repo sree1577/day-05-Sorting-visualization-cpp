@@ -45,8 +45,6 @@ P5 of P30 Sorting Visualizer/
 │
 └── README.md
 
-yaml
-Copy code
 
 ---
 
@@ -62,12 +60,11 @@ Copy code
 ## ▶️ How to Run the Project
 
 ### Step 1: Compile the C++ Program
-```powershell
 g++ sort_engine.cpp -o sort_engine
+
 Step 2: Run the C++ Executable
-powershell
-Copy code
 .\sort_engine.exe
+
 Step 3: Copy the Output
 Copy the generated array steps from the terminal.
 
@@ -103,7 +100,9 @@ Random array generator
 Live C++ → Browser connection
 
 🏷️ Tags
-C++ Sorting Algorithms Data Structures
-HTML CSS JavaScript
+C++ 
+Sorting Algorithms 
+Data Structures
+HTML 🔷 CSS 🔷 JavaScript
 Algorithm Visualization Beginner Project
 
