@@ -23,10 +23,10 @@ This project is part of my **30 Days – 30 Projects** challenge.
 
 ## 🧠 Tech Stack
 
-- **C++** – Sorting logic & step generation
-- **HTML** – Structure
-- **CSS** – Styling & animations
-- **JavaScript** – Animation engine
+- **C++** – Sorting logic & step generation  
+- **HTML** – Structure  
+- **CSS** – Styling & animations  
+- **JavaScript** – Animation engine  
 
 ---
 
@@ -53,7 +53,7 @@ Copy code
 ## ⚙️ How It Works
 
 1. Sorting algorithms are written in **C++**
-2. Each algorithm records array states after swaps/shifts
+2. Each algorithm records array states after swaps or shifts
 3. These steps are copied into JavaScript
 4. JavaScript animates each step using bars in the browser
 
@@ -78,18 +78,18 @@ Step 5: Open the Web App
 Open index.html in your browser and click Visualize.
 
 📸 Preview
-Bars animate to show how elements move during sorting.
+Animated bars visually demonstrate how elements move during sorting.
 
 🎯 Learning Outcomes
 Clear understanding of sorting algorithms
 
 Improved algorithmic thinking
 
-Hands-on C++ + frontend integration
+Hands-on C++ and frontend integration
 
 Debugging real-world frontend issues
 
-Experience building visual algorithm tools
+Experience building algorithm visualization tools
 
 📌 Future Improvements
 Add Merge Sort & Heap Sort
@@ -103,5 +103,7 @@ Random array generator
 Live C++ → Browser connection
 
 🏷️ Tags
-C++ Sorting Algorithms Data Structures HTML CSS JavaScript
+C++ Sorting Algorithms Data Structures
+HTML CSS JavaScript
 Algorithm Visualization Beginner Project
+
