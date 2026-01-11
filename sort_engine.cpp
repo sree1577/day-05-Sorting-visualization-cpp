@@ -11,9 +11,10 @@ void printArray(const vector<int>& arr) {
     cout << "]";
 }
 
-// --------- BUBBLE SORT ---------
 void bubbleSort(vector<int> arr) {
     cout << "\"bubble\": [\n";
+    printArray(arr);
+    cout << ",\n";
     for (int i = 0; i < arr.size(); i++) {
         for (int j = 0; j < arr.size() - i - 1; j++) {
             if (arr[j] > arr[j + 1]) {
@@ -26,9 +27,10 @@ void bubbleSort(vector<int> arr) {
     cout << "],\n";
 }
 
-// --------- INSERTION SORT ---------
 void insertionSort(vector<int> arr) {
     cout << "\"insertion\": [\n";
+    printArray(arr);
+    cout << ",\n";
     for (int i = 1; i < arr.size(); i++) {
         int key = arr[i];
         int j = i - 1;
@@ -45,13 +47,34 @@ void insertionSort(vector<int> arr) {
     cout << "],\n";
 }
 
-// --------- MAIN ---------
+void selectionSort(vector<int> arr) {
+    cout << "\"selection\": [\n";
+    printArray(arr);
+    cout << ",\n";
+
+    for (int i = 0; i < arr.size() - 1; i++) {
+        int minIdx = i;
+
+        for (int j = i + 1; j < arr.size(); j++) {
+            if (arr[j] < arr[minIdx]) {
+                minIdx = j;
+            }
+        }
+
+        swap(arr[i], arr[minIdx]);
+        printArray(arr);
+        cout << ",\n";
+    }
+    cout << "]\n";
+}
+
 int main() {
     vector<int> arr = {5, 3, 8, 4, 2};
 
     cout << "{\n";
     bubbleSort(arr);
     insertionSort(arr);
+    selectionSort(arr);
     cout << "}\n";
 
     return 0;

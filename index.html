@@ -12,9 +12,18 @@
 <select id="algo">
   <option value="bubble">Bubble Sort</option>
   <option value="insertion">Insertion Sort</option>
+  <option value="selection">Selection Sort</option>
+</select>
+
+<select id="speed">
+  <option value="800">Slow</option>
+  <option value="500" selected>Medium</option>
+  <option value="200">Fast</option>
 </select>
 
 <button onclick="start()">Visualize</button>
+<button onclick="generateArray()">Generate New Array</button>
+<button onclick="reset()">Reset</button>
 
 <div id="container"></div>
 

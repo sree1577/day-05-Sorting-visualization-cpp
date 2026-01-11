@@ -1,7 +1,8 @@
 # Day 5 – Sorting Visualizer (C++ + Web GUI)
 
-A web-based **Sorting Visualizer** that demonstrates how different sorting algorithms work step-by-step.  
-The sorting logic is implemented in **C++**, and the visualization is done using **HTML, CSS, and JavaScript**.
+A web-based **Sorting Visualizer** that demonstrates how classic sorting algorithms work step-by-step using animated bars.
+
+The sorting logic is implemented in **C++**, and the visualization layer is built using **HTML, CSS, and JavaScript**.
 
 This project is part of my **30 Days – 30 Projects** challenge.
 
@@ -9,24 +10,25 @@ This project is part of my **30 Days – 30 Projects** challenge.
 
 ## 🚀 Features
 
-- Visualizes sorting using animated bars
+- Visualizes sorting algorithms using animated bars
 - Supports multiple sorting algorithms:
   - Bubble Sort
-  - Selection Sort
   - Insertion Sort
-  - Quick Sort (step-based)
+  - Selection Sort
 - Dropdown to select sorting algorithm
+- Speed control (Slow / Medium / Fast)
+- Reset and new array generation
 - Smooth CSS-based animations
-- Beginner-friendly and interview-oriented
+- Beginner-friendly and interview-oriented project
 
 ---
 
 ## 🧠 Tech Stack
 
-- **C++** – Sorting logic & step generation  
-- **HTML** – Structure  
-- **CSS** – Styling & animations  
-- **JavaScript** – Animation engine  
+- **C++** – Sorting logic and step generation  
+- **HTML** – Page structure  
+- **CSS** – Styling and animations  
+- **JavaScript** – Visualization and animation engine  
 
 ---
 
@@ -45,15 +47,16 @@ P5 of P30 Sorting Visualizer/
 │
 └── README.md
 
-
 ---
 
 ## ⚙️ How It Works
 
-1. Sorting algorithms are written in **C++**
-2. Each algorithm records array states after swaps or shifts
-3. These steps are copied into JavaScript
-4. JavaScript animates each step using bars in the browser
+1. Sorting algorithms are implemented in **C++** (`sort_engine.cpp`)
+2. Each algorithm prints array states after swaps or shifts
+3. These steps are copied into the JavaScript `data` object
+4. JavaScript animates each step using vertical bars in the browser
+
+This approach cleanly separates **algorithm logic** from **visualization logic**.
 
 ---
 
@@ -78,31 +81,26 @@ Open index.html in your browser and click Visualize.
 Animated bars visually demonstrate how elements move during sorting.
 
 🎯 Learning Outcomes
-Clear understanding of sorting algorithms
 
-Improved algorithmic thinking
-
-Hands-on C++ and frontend integration
-
-Debugging real-world frontend issues
-
-Experience building algorithm visualization tools
+- Clear understanding of Bubble, Insertion, and Selection Sort
+- Improved algorithmic thinking
+- Hands-on experience with C++ and frontend integration
+- Understanding of step-based algorithm visualization
+- Practice with debugging UI animation logic
 
 📌 Future Improvements
-Add Merge Sort & Heap Sort
 
-Speed control slider
-
-Color highlights for comparisons and swaps
-
-Random array generator
-
-Live C++ → Browser connection
+- Add Merge Sort and Quick Sort
+- Highlight comparisons and swaps with colors
+- Dynamic array size control
+- Generate sorting steps directly in JavaScript
+- Live C++ → Browser integration
 
 🏷️ Tags
-C++ 
-Sorting Algorithms 
-Data Structures
-HTML 🔷 CSS 🔷 JavaScript
-Algorithm Visualization Beginner Project
 
+- C++
+- Sorting Algorithms
+- Data Structures
+- HTML • CSS • JavaScript
+- Algorithm Visualization
+- Beginner-Friendly Project
